@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apply for Classes | Jesstudios</title>
+
+    <link rel="stylesheet" href="apply.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                JES<span>STUDIOS</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#classes">Classes</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+
+            <button class="menu-btn" id="menuBtn">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- APPLICATION HERO -->
+    <section class="application-hero">
+
+        <div class="container">
+
+            <p>JESSTUDIOS TRAINING</p>
+
+            <h1>
+                Apply for
+                <span>Classes</span>
+            </h1>
+
+            <p class="application-intro">
+                Take the next step and develop your creative skills
+                with Jesstudios.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- APPLICATION SECTION -->
+    <section class="application-section">
+
+        <div class="container application-container">
+
+            <!-- LEFT SIDE -->
+            <div class="application-info">
+
+                <p class="section-label">
+                    START YOUR JOURNEY
+                </p>
+
+                <h2>
+                    Learn. Create.
+                    <span>Grow.</span>
+                </h2>
+
+                <p>
+                    Our classes are designed to give you practical
+                    knowledge and skills that you can use to create
+                    professional work.
+                </p>
+
+                <div class="application-benefits">
+
+                    <div class="benefit">
+                        <div class="benefit-icon">🎨</div>
+
+                        <div>
+                            <h3>Graphics Design</h3>
+                            <p>
+                                Learn how to create professional
+                                graphics and visual designs.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="benefit">
+                        <div class="benefit-icon">🎬</div>
+
+                        <div>
+                            <h3>Video Editing</h3>
+                            <p>
+                                Learn to edit engaging and
+                                professional videos.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="benefit">
+                        <div class="benefit-icon">📸</div>
+
+                        <div>
+                            <h3>Photography</h3>
+                            <p>
+                                Learn photography techniques,
+                                composition and lighting.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FORM -->
+            <div class="application-form-box">
+
+                <div class="form-header">
+
+                    <h2>Class Application</h2>
+
+                    <p>
+                        Fill in your details and we'll get back to you.
+                    </p>
+
+                </div>
+
+
+                <form
+                    id="applicationForm"
+                    action="https://formsubmit.co/samsonoluyemi06@gmail.com"
+                    method="POST"
+                >
+
+                    <!-- FormSubmit settings -->
+                    <input
+                        type="hidden"
+                        name="_subject"
+                        value="New Jesstudios Class Application"
+                    >
+
+                    <input
+                        type="hidden"
+                        name="_captcha"
+                        value="false"
+                    >
+
+                    <input
+                        type="hidden"
+                        name="_template"
+                        value="table"
+                    >
+
+
+                    <!-- NAME -->
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="Full Name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="Email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- PHONE -->
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="Phone Number"
+                            placeholder="e.g. 08012345678"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- CLASS -->
+                    <div class="form-group">
+
+                        <label for="class">
+                            Select Class
+                        </label>
+
+                        <select
+                            id="class"
+                            name="Selected Class"
+                            required
+                        >
+
+                            <option value="">
+                                -- Select a class --
+                            </option>
+
+                            <option value="Graphics Design">
+                                Graphics Design
+                            </option>
+
+                            <option value="Video Editing">
+                                Video Editing
+                            </option>
+
+                            <option value="Photography">
+                                Photography
+                            </option>
+
+                            <option value="Graphics Design & Video Editing">
+                                Graphics Design & Video Editing
+                            </option>
+
+                            <option value="All Classes">
+                                All Classes
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- MESSAGE -->
+                    <div class="form-group">
+
+                        <label for="message">
+                            Additional Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="Message"
+                            rows="4"
+                            placeholder="Tell us anything you'd like us to know..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                    >
+                        Submit Application
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SUCCESS POPUP -->
+    <div class="success-popup" id="successPopup">
+
+        <div class="success-box">
+
+            <button
+                class="close-popup"
+                id="closePopup"
+            >
+                ×
+            </button>
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+            <h2>Application Submitted!</h2>
+
+            <p>
+                Thank you for applying to Jesstudios.
+                We have received your application and
+                will contact you soon.
+            </p>
+
+            <button
+                class="popup-btn"
+                id="popupOk"
+            >
+                Okay
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    JES<span>STUDIOS</span>
+                </a>
+
+                <p>
+                    Creativity. Quality. Excellence.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <a href="index.html">Home</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#classes">Classes</a>
+                <a href="index.html#about">About</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h4>Contact</h4>
+
+                <p>📱 +234 703 779 9643</p>
+
+                <p>
+                    📧 samsonoluyemi06@gmail.com
+                </p>
+
+                <a
+                    href="https://wa.me/2347037799643?text=Hello%20Jesstudios,%20I%20would%20like%20to%20make%20an%20inquiry."
+                    target="_blank"
+                >
+                    WhatsApp Us
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>
+                © <span id="year"></span> Jesstudios.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="apply.js"></script>
+
+</body>
+</html>
